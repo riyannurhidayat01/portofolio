@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Website Portofolio Profesional Riyan Nurhidayat - Mahasiswa D4 Teknik Informatika Universitas Harkat Negeri. Developer, AI Enthusiast, dan Mobile Developer.">
+    <title>Riyan Nurhidayat | Portofolio Profesional</title>
+    
+    <!-- Google Fonts: Outfit (Headings) & Inter (Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Core CSS Link -->
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <span class="logo-accent">&lt;</span>Riyan<span class="logo-accent">/&gt;</span>
+            </a>
+            
+            <!-- Desktop Navigation Links -->
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">Tentang</a></li>
+                <li><a href="#experience" class="nav-link">Pengalaman</a></li>
+                <li><a href="#projects" class="nav-link">Proyek</a></li>
+                <li><a href="#certificates" class="nav-link">Sertifikat</a></li>
+                <li><a href="#contact" class="nav-link">Kontak</a></li>
+            </ul>
+
+            <!-- Theme Toggle and Mobile Menu Button -->
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Theme">
+                    <i data-lucide="moon" class="theme-icon-dark"></i>
+                    <i data-lucide="sun" class="theme-icon-light"></i>
+                </button>
+                
+                <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Open Menu">
+                    <i data-lucide="menu" class="menu-icon-open"></i>
+                    <i data-lucide="x" class="menu-icon-close" style="display: none;"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Dropdown Navigation -->
+        <div class="mobile-menu" id="mobile-menu">
+            <ul class="mobile-links">
+                <li><a href="#home" class="mobile-link">Home</a></li>
+                <li><a href="#about" class="mobile-link">Tentang</a></li>
+                <li><a href="#experience" class="mobile-link">Pengalaman</a></li>
+                <li><a href="#projects" class="mobile-link">Proyek</a></li>
+                <li><a href="#certificates" class="mobile-link">Sertifikat</a></li>
+                <li><a href="#contact" class="mobile-link">Kontak</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Header / Hero Section -->
+    <header id="home" class="hero-section">
+        <div class="hero-bg-glow"></div>
+        <div class="container hero-container">
+            <div class="hero-content reveal">
+                <div class="status-badge">
+                    <span class="badge-dot"></span>
+                    <span>Aktif & Terbuka untuk Project</span>
+                </div>
+                <h1 class="hero-title">
+                    Halo, Saya <span class="gradient-text">Riyan Nurhidayat</span>
+                </h1>
+                <p class="hero-tagline">Mahasiswa Informatika | Developer | AI Enthusiast</p>
+                <p class="hero-description">
+                    Mahasiswa D4 Teknik Informatika di Universitas Harkat Negeri yang berdedikasi tinggi dan memiliki minat mendalam di bidang pengembangan aplikasi (web & mobile), kecerdasan buatan (AI), serta pengolahan data. Aktif mengeksplorasi teknologi baru dan membangun solusi inovatif.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">
+                        <span>Lihat Portofolio</span>
+                        <i data-lucide="arrow-right"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">Hubungi Saya</a>
+                </div>
+                <div class="hero-socials">
+                    <a href="https://github.com/riyannurhidayat01" target="_blank" rel="noopener" class="social-icon-link" aria-label="GitHub">
+                        <i data-lucide="github"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/riyan-nurhidayat-000b67296/" target="_blank" rel="noopener" class="social-icon-link" aria-label="LinkedIn">
+                        <i data-lucide="linkedin"></i>
+                    </a>
+                    <a href="https://www.instagram.com/riyanz_01?igsh=MWllbnF3dGtldDZ5bg==" target="_blank" rel="noopener" class="social-icon-link" aria-label="Instagram">
+                        <i data-lucide="instagram"></i>
+                    </a>
+                    <a href="mailto:riyannurhidayat297@gmail.com" class="social-icon-link" aria-label="Email">
+                        <i data-lucide="mail"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="hero-image-wrapper reveal delay-1">
+                <div class="profile-card-glow"></div>
+                <div class="profile-card">
+                    <div class="profile-image-container">
+                        <img src="assets/profile.png" alt="Foto Profil Riyan Nurhidayat" class="profile-photo">
+                    </div>
+                    <div class="profile-info">
+                        <h3>Riyan Nurhidayat</h3>
+                        <p>D4 Teknik Informatika</p>
+                        <span>Universitas Harkat Negeri</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Tentang Saya Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title">👨💻 Tentang Saya</h2>
+                <div class="section-underline"></div>
+                <p class="section-subtitle">Latar belakang, keahlian teknis, dan soft skill yang saya miliki</p>
+            </div>
+            
+            <div class="about-grid">
+                <!-- Background and Info Column -->
+                <div class="about-info-col reveal">
+                    <div class="about-card">
+                        <h3>Perjalanan & Visi</h3>
+                        <p>Sebagai mahasiswa D4 Teknik Informatika di Universitas Harkat Negeri, saya memadukan pemahaman teori akademis yang kuat dengan praktik pengembangan software secara nyata. Saya percaya bahwa teknologi dapat menyederhanakan kehidupan sehari-hari dan memecahkan tantangan bisnis yang kompleks.</p>
+                        <p>Keahlian utama saya mencakup pengembangan backend dengan Python/Flask, pembuatan aplikasi mobile lintas platform dengan Flutter, pemrograman sistem dengan Java, serta integrasi model AI dan Computer Vision menggunakan OpenCV dan YOLO. Saya berkomitmen untuk menghasilkan kode yang bersih, efisien, dan mudah dipelihara.</p>
+                        
+                        <div class="soft-skills-container">
+                            <h4>Soft Skills Utama</h4>
+                            <div class="soft-skills-grid">
+                                <div class="soft-skill-badge">
+                                    <i data-lucide="lightbulb" class="skill-icon"></i>
+                                    <span>Problem Solving</span>
+                                </div>
+                                <div class="soft-skill-badge">
+                                    <i data-lucide="users" class="skill-icon"></i>
+                                    <span>Teamwork</span>
+                                </div>
+                                <div class="soft-skill-badge">
+                                    <i data-lucide="brain" class="skill-icon"></i>
+                                    <span>Critical Thinking</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Skills Progress Bar Column -->
+                <div class="about-skills-col reveal delay-1">
+                    <div class="about-card">
+                        <h3>Statistik Keahlian</h3>
+                        <p class="skills-intro">Tingkat kompetensi teknis berdasarkan jam terbang proyek akademik dan profesional:</p>
+                        
+                        <div class="skills-list">
+                            <!-- Skill 1 -->
+                            <div class="skill-item">
+                                <div class="skill-meta">
+                                    <span class="skill-name">Python (Machine Learning & AI)</span>
+                                    <span class="skill-percentage">90%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="width: 90%;"></div>
+                                </div>
+                            </div>
+                            
+                            <!-- Skill 2 -->
+                            <div class="skill-item">
+                                <div class="skill-meta">
+                                    <span class="skill-name">Flutter (Mobile Development)</span>
+                                    <span class="skill-percentage">88%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="width: 88%;"></div>
+                                </div>
+                            </div>
+
+                            <!-- Skill 3 -->
+                            <div class="skill-item">
+                                <div class="skill-meta">
+                                    <span class="skill-name">Java (NetBeans & Swing)</span>
+                                    <span class="skill-percentage">85%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="width: 85%;"></div>
+                                </div>
+                            </div>
+                            
+                            <!-- Skill 4 -->
+                            <div class="skill-item">
+                                <div class="skill-meta">
+                                    <span class="skill-name">MongoDB & MySQL (Database)</span>
+                                    <span class="skill-percentage">82%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="width: 82%;"></div>
+                                </div>
+                            </div>
+
+                            <!-- Skill 5 -->
+                            <div class="skill-item">
+                                <div class="skill-meta">
+                                    <span class="skill-name">Flask (Backend API)</span>
+                                    <span class="skill-percentage">80%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="width: 80%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pengalaman Section -->
+    <section id="experience" class="experience-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title">🎓 Pengalaman Akademis</h2>
+                <div class="section-underline"></div>
+                <p class="section-subtitle">Aktivitas dan kontribusi saya dalam proyek akademis di lingkungan universitas</p>
+            </div>
+            
+            <div class="timeline reveal">
+                <!-- Timeline Item 1 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2024 - 2025</div>
+                    <div class="timeline-content">
+                        <h3>Pengembangan Website UMKM</h3>
+                        <span class="timeline-company">Proyek Akademik Kuliah</span>
+                        <p>Merancang, mengembangkan, dan menerapkan website katalog produk serta profil bisnis untuk UMKM lokal sebagai bagian dari tugas besar mata kuliah. Sistem dibangun untuk mendukung digitalisasi UMKM dengan antarmuka yang responsif dan optimasi pencarian produk.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Proyek Unggulan Section -->
+    <section id="projects" class="projects-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title">💻 Proyek Unggulan</h2>
+                <div class="section-underline"></div>
+                <p class="section-subtitle">Beberapa hasil karya terbaik saya dalam bidang Pengembangan Aplikasi Web dan Mobile</p>
+            </div>
+            
+            <div class="projects-grid">
+                <!-- Project 1: Aplikasi Kesehatan -->
+                <article class="project-card reveal">
+                    <div class="project-img-container">
+                        <img src="assets/project-health.png" alt="Screenshot Aplikasi Kesehatan Kita Sehat" class="project-real-img">
+                        <span class="project-tech-badge-overlay">Mobile App</span>
+                    </div>
+                    <div class="project-details">
+                        <h3 class="project-title">Aplikasi Kesehatan (Kita Sehat)</h3>
+                        <p class="project-desc">Aplikasi asisten kesehatan mandiri untuk memantau kesehatan harian, membuat jadwal dokter, dan melacak histori resep obat pengguna.</p>
+                        <div class="project-tags">
+                            <span class="tag">Flutter</span>
+                            <span class="tag">Flask</span>
+                            <span class="tag">REST API</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn-project-action view-details-btn" data-project="health-app">
+                                <i data-lucide="info"></i> Detail
+                            </a>
+                            <a href="https://github.com/faiz-am/cpstons6" target="_blank" rel="noopener" class="btn-project-action">
+                                <i data-lucide="github"></i> GitHub
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 2: Website PAUD Elfath Kids -->
+                <article class="project-card reveal delay-1">
+                    <div class="project-img-container">
+                        <img src="assets/project-elfath.png" alt="Screenshot Website PAUD Elfath Kids" class="project-real-img">
+                        <span class="project-tech-badge-overlay">WordPress CMS</span>
+                    </div>
+                    <div class="project-details">
+                        <h3 class="project-title">Website PAUD Elfath Kids</h3>
+                        <p class="project-desc">Website profil institusi pendidikan anak usia dini (PAUD) Elfath Kids yang menyediakan pendaftaran online dan informasi akademik.</p>
+                        <div class="project-tags">
+                            <span class="tag">WordPress</span>
+                            <span class="tag">PHP</span>
+                            <span class="tag">Web Design</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn-project-action view-details-btn" data-project="paud-elfath">
+                                <i data-lucide="info"></i> Detail
+                            </a>
+                            <a href="https://dev-paud-elfath-kids.pantheonsite.io/" target="_blank" rel="noopener" class="btn-project-action">
+                                <i data-lucide="external-link"></i> Kunjungi
+                            </a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+        </div>
+    </section>
+
+    <!-- Sertifikat Section -->
+    <section id="certificates" class="certificates-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title">🏆 Sertifikat Kompetensi</h2>
+                <div class="section-underline"></div>
+                <p class="section-subtitle">Sertifikat pelatihan IT resmi yang telah saya selesaikan dengan sukses</p>
+            </div>
+            
+            <div class="certificates-gallery">
+                <!-- Certificate 1 -->
+                <div class="certificate-card reveal" data-cert="dicoding-cloud">
+                    <div class="cert-icon-container">
+                        <i data-lucide="award" class="cert-gold-icon"></i>
+                    </div>
+                    <div class="cert-details">
+                        <span class="cert-type training">Pelatihan</span>
+                        <h3>Belajar Dasar Cloud & Gen AI di AWS</h3>
+                        <p class="cert-provider">Dicoding Indonesia</p>
+                        <p class="cert-desc">Pelatihan dasar Cloud Computing dan Generative AI AWS mencakup EC2, IAM, DynamoDB, dan layanan AI/ML AWS.</p>
+                    </div>
+                </div>
+
+                <!-- Certificate 2 -->
+                <div class="certificate-card reveal delay-1" data-cert="dicoding-ai">
+                    <div class="cert-icon-container">
+                        <i data-lucide="award" class="cert-gold-icon"></i>
+                    </div>
+                    <div class="cert-details">
+                        <span class="cert-type training">Pelatihan</span>
+                        <h3>Belajar Dasar AI</h3>
+                        <p class="cert-provider">Dicoding Indonesia</p>
+                        <p class="cert-desc">Pelatihan dasar Artificial Intelligence mencakup konsep dasar AI, Machine Learning, dan Deep Learning.</p>
+                    </div>
+                </div>
+
+                <!-- Certificate 3 -->
+                <div class="certificate-card reveal" data-cert="huawei-hcia">
+                    <div class="cert-icon-container">
+                        <i data-lucide="award" class="cert-gold-icon"></i>
+                    </div>
+                    <div class="cert-details">
+                        <span class="cert-type training">Pelatihan</span>
+                        <h3>HCIA-Cloud Service / HCIA-AI</h3>
+                        <p class="cert-provider">Huawei Academy</p>
+                        <p class="cert-desc">Sertifikasi pelatihan teknologi resmi dari Huawei Academy (Dapat disesuaikan detailnya).</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hubungi Saya / Kontak Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title">📞 Hubungi Saya</h2>
+                <div class="section-underline"></div>
+                <p class="section-subtitle">Mari berdiskusi tentang proyek kolaborasi, magang, atau tawaran kerja</p>
+            </div>
+            
+            <div class="contact-grid">
+                <!-- Contact Channels Card -->
+                <div class="contact-info-panel reveal">
+                    <div class="contact-card">
+                        <h3>Saluran Komunikasi</h3>
+                        <p>Silakan hubungi saya melalui platform di bawah ini. Saya akan berusaha membalas pesan Anda dalam kurun waktu 24 jam.</p>
+                        
+                        <div class="contact-channels">
+                            <!-- Email -->
+                            <a href="mailto:riyannurhidayat297@gmail.com" class="channel-item">
+                                <div class="channel-icon-container email-icon">
+                                    <i data-lucide="mail"></i>
+                                </div>
+                                <div class="channel-text">
+                                    <span>Kirim Email</span>
+                                    <p>riyannurhidayat297@gmail.com</p>
+                                </div>
+                            </a>
+                            
+                            <!-- LinkedIn -->
+                            <a href="https://www.linkedin.com/in/riyan-nurhidayat-000b67296/" target="_blank" rel="noopener" class="channel-item">
+                                <div class="channel-icon-container linkedin-icon">
+                                    <i data-lucide="linkedin"></i>
+                                </div>
+                                <div class="channel-text">
+                                    <span>LinkedIn</span>
+                                    <p>riyan-nurhidayat-000b67296</p>
+                                </div>
+                            </a>
+                            
+                            <!-- GitHub -->
+                            <a href="https://github.com/riyannurhidayat01" target="_blank" rel="noopener" class="channel-item">
+                                <div class="channel-icon-container github-icon">
+                                    <i data-lucide="github"></i>
+                                </div>
+                                <div class="channel-text">
+                                    <span>GitHub Profile</span>
+                                    <p>riyannurhidayat01</p>
+                                </div>
+                            </a>
+
+                            <!-- Instagram -->
+                            <a href="https://www.instagram.com/riyanz_01?igsh=MWllbnF3dGtldDZ5bg==" target="_blank" rel="noopener" class="channel-item">
+                                <div class="channel-icon-container instagram-icon">
+                                    <i data-lucide="instagram"></i>
+                                </div>
+                                <div class="channel-text">
+                                    <span>Instagram</span>
+                                    <p>@riyanz_01</p>
+                                </div>
+                            </a>
+                            
+                            <!-- WhatsApp -->
+                            <a href="https://wa.me/6285691525064" target="_blank" rel="noopener" class="channel-item">
+                                <div class="channel-icon-container whatsapp-icon">
+                                    <i data-lucide="phone"></i>
+                                </div>
+                                <div class="channel-text">
+                                    <span>WhatsApp (Pesan Chat)</span>
+                                    <p>+62 856-9152-5064</p>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Contact Form Card -->
+                <div class="contact-form-panel reveal delay-1">
+                    <div class="contact-card">
+                        <h3>Kirim Formulir Pesan</h3>
+                        <form id="contact-form" class="contact-form">
+                            <div class="form-group">
+                                <label for="form-name">Nama Lengkap</label>
+                                <input type="text" id="form-name" name="name" required placeholder="Masukkan nama lengkap Anda">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="form-email">Alamat Email</label>
+                                <input type="email" id="form-email" name="email" required placeholder="Masukkan alamat email Anda">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="form-subject">Subjek Pesan</label>
+                                <input type="text" id="form-subject" name="subject" required placeholder="Contoh: Penawaran Kerja / Kerjasama Project">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="form-message">Pesan Anda</label>
+                                <textarea id="form-message" name="message" rows="5" required placeholder="Tuliskan pesan terperinci Anda di sini..."></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary btn-submit" id="btn-submit">
+                                <span>Kirim Pesan</span>
+                                <i data-lucide="send"></i>
+                            </button>
+                            
+                            <div id="form-status-msg" class="status-msg" style="display: none;"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#home" class="footer-logo">
+                    <span class="logo-accent">&lt;</span>Riyan<span class="logo-accent">/&gt;</span>
+                </a>
+                <p>Membangun masa depan digital berbasis Kecerdasan Buatan dan Aplikasi Lintas Platform.</p>
+            </div>
+            
+            <div class="footer-nav">
+                <h4>Navigasi</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">Tentang</a></li>
+                    <li><a href="#experience">Pengalaman</a></li>
+                    <li><a href="#projects">Proyek</a></li>
+                    <li><a href="#certificates">Sertifikat</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-info">
+                <h4>Universitas</h4>
+                <p>Program Studi D4 Teknik Informatika<br>Universitas Harkat Negeri</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container">
+                <p>&copy; 2026 Riyan Nurhidayat. All rights reserved.</p>
+                <p>Dibuat dengan <i data-lucide="heart" class="heart-icon"></i> untuk portofolio profesional.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Details Modal / Lightbox -->
+    <div class="modal" id="details-modal" aria-hidden="true" style="display: none;">
+        <div class="modal-backdrop" id="modal-backdrop"></div>
+        <div class="modal-content-wrapper">
+            <button class="modal-close" id="modal-close" aria-label="Tutup Detail">
+                <i data-lucide="x"></i>
+            </button>
+            <div class="modal-body" id="modal-body">
+                <!-- Dynamic content injected by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Core Javascript Link -->
+    <script src="index.js"></script>
+</body>
+</html>
